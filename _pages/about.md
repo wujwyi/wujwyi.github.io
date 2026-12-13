@@ -16,6 +16,7 @@ My research focuses on:
 
 - **Retrieval-Augmented Generation (RAG)**
 - **Search Agents**
+- **Agent Memory & Evaluation**
 - **LLM Post-training & Alignment (RL for LLM Agents)**
 
 **I will graduate in June 2027 and am currently looking for full-time opportunities in LLM and Agent research/engineering.** Feel free to reach out via **wujwyi@126.com**.
