@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a 4th-year Ph.D. student at the **School of Data Science and Engineering, East China Normal University (ECNU DASE)**, advised by [Prof. **Ming Gao**](https://scholar.google.com/citations?user=vwI3qB0AAAAJ&hl=zh-CN) and [Prof. **Xiang Li**](https://lixiang3776.github.io/). I have interned at **Baidu Search**, **Tencent Hunyuan**, and **ByteDance Volcengine Ark**.
+I am a fifth-year Ph.D. student at the **School of Data Science and Engineering, East China Normal University (ECNU DASE)**, advised by [Prof. **Ming Gao**](https://scholar.google.com/citations?user=vwI3qB0AAAAJ&hl=zh-CN) and [Prof. **Xiang Li**](https://lixiang3776.github.io/). As an intern at **Baidu AI Cloud**, I work on agent memory for **DuMate**. I previously interned at **Baidu Search**, **Tencent Hunyuan**, and **ByteDance Volcengine Ark**.
 
 My research focuses on:
 
@@ -24,6 +24,7 @@ My research focuses on:
 # 🔥 News
 
 - *2026.10*: &nbsp;Attended **EMNLP 2026** in Budapest, Hungary, and presented **CalibAdv** and **N2NSC**.
+- *2026.09*: &nbsp;Joined the **DuMate** team at **Baidu AI Cloud** as an Agent Strategy Intern.
 - *2026.08*: &nbsp;Paper *"Negative Advantage Is a Double-Edged Sword"* accepted to **EMNLP 2026 Findings**.
 - *2026.08*: &nbsp;Paper *"Node-to-Neighborhood Semantic Consistency"* accepted to **EMNLP 2026 Findings**.
 - *2026.06*: &nbsp;Joined **ByteDance Volcengine Ark** as an LLM Algorithm Intern.
@@ -70,6 +71,10 @@ My research focuses on:
   Kangyang Luo, Yuzhuo Bai, Shuzheng Si, Cheng Gao, Zhitong Wang, Yingli Shen, Wenhao Li, Zhu Liu, Yufeng Han, **Jiayi Wu**, Cunliang Kong, Maosong Sun.  
   ***ACL 2026.*** [[Paper]](https://aclanthology.org/2026.acl-long.1122/)
 
+- **Integrating LLM-Derived Multi-Semantic Intent into Graph Model for Session-based Recommendation**  
+  Shuo Zhang, Xiao Li, **Jiayi Wu**, Fan Yang, Xiang Li, Ming Gao.  
+  ***Accepted for publication in ACM Transactions on Knowledge Discovery from Data (TKDD).*** [[Paper]](https://arxiv.org/abs/2507.20147)
+
 - **Retrieval, Reward, and Training Protocols: What Matters in Training Search Agents?**  
   Yibo Zhao, Zichen Ding, **Jiayi Wu**, Zun Wang, Xiang Li.  
   *arXiv preprint, 2026.* [[Paper]](https://arxiv.org/abs/2605.27881)
@@ -82,16 +87,15 @@ My research focuses on:
   Yuchen Li, Hengyi Cai, Rui Kong, Xinran Chen, Jiamin Chen, Jun Yang, Haojie Zhang, Jiayi Li, **Jiayi Wu**, Yiqun Chen, Changle Qu, Wenwen Ye, Lixin Su, Xinyu Ma, Lingyong Yan, Long Xia, Daiting Shi, Junfeng Wang, Xiangyu Zhao, Jiashu Zhao, Haoyi Xiong, Shuaiqiang Wang, Dawei Yin.  
   *Baidu Search Technical Report, 2025.* [[Paper]](https://arxiv.org/abs/2506.17188)
 
-- **Integrating LLM-Derived Multi-Semantic Intent into Graph Model for Session-based Recommendation**  
-  Shuo Zhang, Xiao Li, **Jiayi Wu**, Fan Yang, Xiang Li, Ming Gao.  
-  *arXiv preprint, 2025.* [[Paper]](https://arxiv.org/abs/2507.20147)
-
 - **AdaSwitch: Adaptive Switching between Small and Large Agents for Effective Cloud-Local Collaborative Learning**  
   Hao Sun, **Jiayi Wu**, Hengyi Cai, Xiaochi Wei, Yue Feng, Bo Wang, Shuaiqiang Wang, Yan Zhang, Dawei Yin.  
   ***EMNLP 2024 Main Conference.*** [[Paper]](https://arxiv.org/abs/2410.13181)
 
 
 # 💻 Internships
+
+- **Baidu AI Cloud, DuMate** &nbsp;·&nbsp; *2026.09 – Present*  
+  Agent Strategy Intern. I design the evaluation framework, build datasets, and run experiments for a new benchmark that tests agent memory on realistic tasks. I also help refine how DuMate uses memory.
 
 - **ByteDance, Volcengine Ark** &nbsp;·&nbsp; *2026.06 – 2026.08*  
   LLM Algorithm Intern.
