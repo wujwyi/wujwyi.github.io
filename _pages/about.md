@@ -95,7 +95,7 @@ My research focuses on:
 # 💻 Internships
 
 - **Baidu AI Cloud, DuMate** &nbsp;·&nbsp; *2026.09 – Present*  
-  Agent Strategy Intern. I design the evaluation framework, build datasets, and run experiments for a new benchmark that tests agent memory on realistic tasks. I also help refine how DuMate uses memory.
+  Agent Strategy Intern.
 
 - **ByteDance, Volcengine Ark** &nbsp;·&nbsp; *2026.06 – 2026.08*  
   LLM Algorithm Intern.
